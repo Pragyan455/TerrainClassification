@@ -1,0 +1,12 @@
+Test accuracy: 98.00%
+              precision    recall  f1-score   support
+
+       LEVEL       0.91      1.00      0.95        10
+      UPHILL       1.00      1.00      1.00        10
+    DOWNHILL       1.00      0.90      0.95        10
+  WHEEL_SLIP       1.00      1.00      1.00        10
+     BLOCKED       1.00      1.00      1.00        10
+
+    accuracy                           0.98        50
+   macro avg       0.98      0.98      0.98        50
+weighted avg       0.98      0.98      0.98        50
